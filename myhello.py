@@ -1,1 +1,1 @@
-print("dem obidient dey ginger gan. naija which way ")
+print("sometimes just zip it. very important")
