@@ -1,1 +1,1 @@
-print("sometimes just zip it. very important")
+print("its new energy bring the real all day")
