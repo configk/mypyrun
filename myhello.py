@@ -1,1 +1,1 @@
-print("its new energy bring the real all day")
+print("its an update to test a reset")
